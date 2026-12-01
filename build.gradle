@@ -94,7 +94,7 @@ dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 	implementation fg.deobf("curse.maven:progressive-mechanics-library-1235043:8854631")
 	implementation fg.deobf("curse.maven:forgotten-nunchakus-1208165:7596922")
-	implementation fg.deobf("curse.maven:justleveling-talents-fork-1515393:8543272")
+	implementation fg.deobf("curse.maven:justleveling-talents-fork-1515393:9655723")
 	implementation fg.deobf("curse.maven:yacl-667299:6336646")
     // SpongePowered Mixin
     implementation 'org.spongepowered:mixin:0.8.5'
