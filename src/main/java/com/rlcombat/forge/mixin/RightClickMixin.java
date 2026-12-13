@@ -21,7 +21,10 @@ public abstract class RightClickMixin {
     public ItemStack startUseItem(ItemStack itemStack) {
         RLCombatMod.Data data = RLCombatMod.get(this.player);
         InteractionHand hand = this.player.getItemInHand(InteractionHand.MAIN_HAND) == itemStack ? InteractionHand.MAIN_HAND : InteractionHand.OFF_HAND;
-        if (data.ticksSinceLastActiveStack < 3 && data.handOfLastActiveStack == hand) {
+        // Only the off hand waits 3 ticks after it stops being used. Skipping the main hand made a held right click
+        // fall through to the off hand right after eating or drinking, so an off hand shield went up instead of the
+        // next food or potion being used
+        if (hand == InteractionHand.OFF_HAND && data.ticksSinceLastActiveStack < 3 && data.handOfLastActiveStack == hand) {
             return ItemStack.EMPTY;
         } else return itemStack;
     }

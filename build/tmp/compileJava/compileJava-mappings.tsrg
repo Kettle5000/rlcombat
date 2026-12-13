@@ -1,0 +1,25 @@
+com/rlcombat/mixin/ClickMixin player f_91074_
+com/rlcombat/mixin/ClickMixin hitResult f_91077_
+com/rlcombat/mixin/ClickMixin gameMode f_91072_
+com/rlcombat/mixin/ClickMixin rightClickDelay f_91011_
+com/rlcombat/mixin/ClickMixin options f_91066_
+com/rlcombat/mixin/ClickMixin level f_91073_
+com/rlcombat/mixin/ClickMixin gameRenderer f_91063_
+com/rlcombat/mixin/SwingMixin swinging f_20911_
+com/rlcombat/mixin/SwingMixin swingTime f_20913_
+com/rlcombat/mixin/SwingMixin swingingArm f_20912_
+com/rlcombat/mixin/ListenerMixin player f_9743_
+com/rlcombat/mixin/ModelMixin body f_102810_
+com/rlcombat/mixin/ModelMixin head f_102808_
+com/rlcombat/mixin/GuiMixin minecraft f_92986_
+com/rlcombat/mixin/GuiMixin screenHeight f_92978_
+com/rlcombat/mixin/GuiMixin screenWidth f_92977_
+com/rlcombat/forge/mixin/RightClickMixin player f_91074_
+com/rlcombat/forge/mixin/HandMixin offHandHeight f_109304_
+com/rlcombat/forge/mixin/HandMixin offHandItem f_109301_
+com/rlcombat/mixin/SwingMixin isUsingItem ()Z m_6117_
+com/rlcombat/mixin/SwingMixin getUsedItemHand ()Lnet/minecraft/world/InteractionHand; m_7655_
+com/rlcombat/mixin/SwingMixin getCurrentSwingDuration ()I m_21304_
+com/rlcombat/mixin/ModelMixin getArm (Lnet/minecraft/world/entity/HumanoidArm;)Lnet/minecraft/client/model/geom/ModelPart; m_102851_
+com/rlcombat/mixin/ModelMixin getAttackArm (Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/world/entity/HumanoidArm; m_102856_
+com/rlcombat/forge/mixin/HandMixin renderArmWithItem (Lnet/minecraft/client/player/AbstractClientPlayer;FFLnet/minecraft/world/InteractionHand;FLnet/minecraft/world/item/ItemStack;FLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V m_109371_

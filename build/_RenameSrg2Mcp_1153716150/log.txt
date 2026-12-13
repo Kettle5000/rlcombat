@@ -1,0 +1,16 @@
+Java Launcher: /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+Arguments: '--task, SRG_TO_MCP, --input, /root/.gradle/caches/modules-2/files-2.1/curse.maven/justleveling-talents-fork-1515393/9655723/c472180e3d7f4c950f12807d23b45c7a166a7b70/justleveling-talents-fork-1515393-9655723.jar, --output, /root/.gradle/caches/forge_gradle/deobf_dependencies/curse/maven/justleveling-talents-fork-1515393/9655723_mapped_official_1.20.1/justleveling-talents-fork-1515393-9655723_mapped_official_1.20.1.jar, --mcp, /root/.gradle/caches/forge_gradle/mcp_repo/net/minecraft/mapping/1.20.1/mapping-1.20.1-mapping.zip, --strip-signatures'
+Classpath:
+ - /root/.gradle/caches/forge_gradle/maven_downloader/net/minecraftforge/installertools/1.4.4/installertools-1.4.4-fatjar.jar
+Working directory: /home/claude/rlcombat/build/_RenameSrg2Mcp_1153716150
+Main class: net.minecraftforge.installertools.ConsoleTool
+====================================
+Task: SRG_TO_MCP
+Input:  /root/.gradle/caches/modules-2/files-2.1/curse.maven/justleveling-talents-fork-1515393/9655723/c472180e3d7f4c950f12807d23b45c7a166a7b70/justleveling-talents-fork-1515393-9655723.jar
+Output: /root/.gradle/caches/forge_gradle/deobf_dependencies/curse/maven/justleveling-talents-fork-1515393/9655723_mapped_official_1.20.1/justleveling-talents-fork-1515393-9655723_mapped_official_1.20.1.jar
+MCP:    /root/.gradle/caches/forge_gradle/mcp_repo/net/minecraft/mapping/1.20.1/mapping-1.20.1-mapping.zip
+Loading MCP Data
+Processing ZIP file
+Stripped Manifest of sha digests
+Stripped Manifest of sha digests
+Process complete

@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Specification-Title: rlcombat
+Specification-Vendor: Kwember, Kettle
+Specification-Version: 1
+Implementation-Title: rlcombat
+Implementation-Version: 1.0.6c
+Implementation-Vendor: Kwember, Kettle
+Implementation-Timestamp: 2026-12-12T21:26:15-0500
+MixinConfigs: rlcombat.mixins.json,rlcombat-common.mixins.json
+
